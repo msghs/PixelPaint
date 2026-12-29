@@ -1,0 +1,6 @@
+{
+  "name": "PixelPaint X",
+  "description": "Android pixel-art editor with layers, blend modes, pixel-perfect brushes, shading, palettes, filters, animation timeline, and multi-format import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
